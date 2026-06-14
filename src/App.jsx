@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const MY_RANK = 2841;
 
@@ -411,6 +412,7 @@ export default function App() {
         )}
 
       </div>
+      <Analytics />
     </div>
   );
 }

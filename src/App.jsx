@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 const MY_RANK = 2841;
 
@@ -411,6 +412,7 @@ export default function App() {
         )}
 
       </div>
+      <SpeedInsights />
     </div>
   );
 }
